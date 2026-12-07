@@ -1,0 +1,32 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+
+<Meta title="Components/Usage guidance" />
+
+# Component guidance
+
+## Button
+
+Use buttons for actions and links for navigation. The shared Button exposes `variant` (`primary`, `secondary`, or `text`), `large`, `disabled`, and native button attributes through its rest props. Its default type is `button`, preventing accidental form submission. Set `type="submit"` when submitting a form.
+
+Provide descriptive visible content through the default slot. Preserve the visible focus outline. The Canvas examples count activations so disabled and keyboard behavior can be exercised.
+
+## Card
+
+Card exposes `title`, optional `eyebrow`, and optional `href`. Its title uses an h2; place cards under an h1 or an appropriate section structure. Its default slot contains supporting content. The title link is the navigation target; the card does not create nested clickable containers.
+
+## EvidencePopover
+
+EvidencePopover exposes `id`, `title`, `closeLabel`, and `className`, plus the default content slot. Keep claims and their source links together. Supply a descriptive heading and a unique ID. The close button has an accessible label and uses native popover dismissal.
+
+The `anchoredPopover` action repositions on scrolling, resizing, and content size changes. Destroying a component removes its listeners. Current browsers must support the native Popover API; test target environments before replacing production overlays.
+
+Use the Sources and notes trigger in the Canvas to test opening, Escape, outside-click dismissal, focus return, and constrained viewport placement.
+
+## Affiliation
+
+Affiliation exposes a visible `label` and a `party` palette key. The visible label carries meaning; the color dot supplements it. A missing affiliation is not evidence of nonpartisanship. Choose an explicit label and disposition in the consuming application before rendering this primitive.
+
+## ResultRow
+
+ResultRow exposes `name`, `votes`, `total`, and a `party` palette key. It formats vote counts and percentage text, and draws a decorative bar. It guards zero totals and nonfinite numeric input. The consuming app remains responsible for validating counts, jurisdiction, election stage, and certification status. The story uses explicitly labeled illustrative data.
+

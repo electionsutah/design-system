@@ -1,0 +1,72 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+
+<Meta title="Getting started/Installation" />
+
+# Installation
+
+The package targets Svelte 5. Development requires Node 22.12 or newer.
+
+## Install the release archive
+
+Versioned GitHub release archives include built JavaScript, declarations, Svelte source, fonts, and styles. An npm-registry publication is not required.
+
+```sh
+npm install https://github.com/electionsutah/design-system/releases/download/v0.1.0/electionsutah-design-system-0.1.0.tgz
+```
+
+## Import styles once
+
+```ts
+import '@electionsutah/design-system/tokens.css';
+import '@electionsutah/design-system/fonts.css';
+import '@electionsutah/design-system/components.css';
+```
+
+Tokens are ordinary CSS custom properties. Font loading is opt-in and self-hosted by the consumer’s bundler. Component styles do not reset the surrounding document.
+
+```svelte
+<script>
+  import { Button, Card, EvidencePopover } from '@electionsutah/design-system';
+</script>
+
+<Button popovertarget="record-evidence">Sources and notes</Button>
+<EvidencePopover id="record-evidence" title="Sources and notes">
+  <p>Explain the claim and link its primary source here.</p>
+</EvidencePopover>
+```
+
+Give every popover a unique, stable ID and make its trigger’s `popovertarget` match that ID. Native popovers provide Escape and outside-click dismissal; the shared action positions them beside the trigger.
+
+## Tailwind v4
+
+Import the generated theme bridge after Tailwind. Use this instead of maintaining a second palette in application CSS.
+
+```css
+@import 'tailwindcss';
+@import '@electionsutah/design-system/theme.css';
+@import '@electionsutah/design-system/fonts.css';
+@import '@electionsutah/design-system/components.css';
+```
+
+## TypeScript and data visualizations
+
+```ts
+import { designColors, tokens } from '@electionsutah/design-system/tokens';
+const affiliationColor = designColors.democratic;
+const gutter = tokens['--layout-page-gutter'];
+```
+
+These exports preserve authored CSS values. Values containing `var()` and `clamp()` are CSS expressions, not computed pixel sizes. Color exports normalize short hex values for existing map and avatar consumers.
+
+## Develop the library
+
+```sh
+npm ci
+npm run dev
+npm run check
+npm run build
+npm pack
+```
+
+Storybook runs at port 6006. `build:package` writes `dist/`; `build:docs` writes `storybook-static/`.
+

@@ -1,0 +1,69 @@
+{
+  "name": "@electionsutah/design-system",
+  "version": "0.1.0",
+  "description": "Shared design foundations and Svelte components for Elections Utah.",
+  "type": "module",
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "files": [
+    "dist",
+    "README.md",
+    "provenance.json",
+    "THIRD_PARTY_NOTICES.md"
+  ],
+  "svelte": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "svelte": "./dist/index.js",
+      "default": "./dist/index.js"
+    },
+    "./tokens": {
+      "types": "./dist/tokens.d.ts",
+      "default": "./dist/tokens.js"
+    },
+    "./tokens.css": "./dist/tokens.css",
+    "./tokens.json": "./dist/tokens.json",
+    "./theme.css": "./dist/theme.css",
+    "./components.css": "./dist/components.css",
+    "./fonts.css": "./dist/fonts.css"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/electionsutah/design-system.git"
+  },
+  "homepage": "https://design.electionsutah.org",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "peerDependencies": {
+    "svelte": "^5.0.0"
+  },
+  "scripts": {
+    "dev": "storybook dev -p 6006 --host 127.0.0.1 --no-open",
+    "tokens": "node scripts/build-tokens.mjs",
+    "build:package": "npm run tokens && svelte-package -i src -o dist",
+    "build:docs": "storybook build --disable-telemetry",
+    "build": "npm run build:package && npm run build:docs",
+    "check": "node scripts/build-tokens.mjs --check && svelte-check --tsconfig ./tsconfig.json && node --test tests/*.test.mjs",
+    "prepack": "npm run build:package"
+  },
+  "devDependencies": {
+    "@storybook/addon-a11y": "11.0.3",
+    "@storybook/addon-docs": "11.0.3",
+    "@storybook/svelte-vite": "11.0.3",
+    "@sveltejs/package": "3.0.3",
+    "@sveltejs/vite-plugin-svelte": "7.3.3",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "postcss": "^8.5.0",
+    "publint": "^0.3.0",
+    "storybook": "11.0.3",
+    "svelte": "5.56.8",
+    "svelte-check": "4.3.1",
+    "typescript": "6.0.3",
+    "vite": "^8.0.0"
+  }
+}

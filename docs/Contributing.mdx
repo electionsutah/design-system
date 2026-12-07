@@ -1,0 +1,33 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+
+<Meta title="Contributing/Workflow" />
+
+# Contributing
+
+## Make a change
+
+1. Edit canonical tokens or shared component source in `src/`.
+2. Update the relevant live story and usage guidance.
+3. Run `npm run tokens` when token values change.
+4. Run `npm run check` and `npm run build`.
+5. Exercise relevant controls and keyboard behavior in Storybook.
+6. Review narrow layouts, contrast, and source provenance.
+
+Avoid copying component styles or token literals into consuming applications. When a new value is specific to one layout or dataset, keep it local until repeated use supports making it a shared token.
+
+## Version and release
+
+Use semantic versioning. Document changes in `CHANGELOG.md`, update the package version, and commit the lockfile. The release workflow packs the validated package and attaches its archive to the matching GitHub release when a version tag is pushed. Before 1.0, minor versions may contain breaking changes; document them explicitly.
+
+The archive filename follows the package version. Consumers pin the release archive and upgrade deliberately. The package is not automatically published to the npm registry.
+
+## Deployment
+
+Netlify builds the documentation with `npm ci` and `npm run build`. The publish directory is `storybook-static`. The intended custom domain is `design.electionsutah.org`. Local project setup and deployment details live in `DEPLOYMENT.md`.
+
+## Website adoption
+
+First move token imports to the shared theme bridge and use the generated TypeScript color exports. Update the website’s design audit to inspect imported theme tokens. Then replace local component implementations incrementally, verifying each route family and source-popover behavior. Keep election data and certification logic in the website.
+
+This first release preserves a provenance snapshot of the website’s current system. The website migration is a separate consumer change so it can be reviewed and released with that application’s existing work.
+

@@ -1,0 +1,26 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+
+<Meta title="Patterns/Evidence and election semantics" />
+
+# Evidence and election semantics
+
+## Sources alongside claims
+
+Keep evidence close to each statement. Use the shared evidence popover, its anchored positioning, and its close control. A generic link at the end of a page does not establish which source supports which claim.
+
+The data source’s publisher, publication date, retrieval date, and scope should be clear. Preserve original source values when consolidating records. Conflicting named affiliations require review; do not infer a party from the color palette.
+
+## Results
+
+Show vote counts and percentages together. State whether results are partial, unofficial, or certified in text. Distinguish zero votes from missing data and a denominator of zero. Avoid implying that a result bar establishes a winner.
+
+Link result displays to their contest and sources. This package contains presentation primitives; Elections Utah’s website owns its result contracts, identities, provenance, and certification logic.
+
+## Affiliations
+
+Pair every party color with its name. Keep nonpartisan, unaffiliated, and not reported distinct. Historical affiliations should retain their original context.
+
+## Entity navigation
+
+Reuse existing [Elections Utah](https://www.electionsutah.org/) entity routes for people, offices, parties, places, and elections. Resolve destinations from the website’s entity helpers rather than guessing slugs from labels.
+

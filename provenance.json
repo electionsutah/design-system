@@ -1,0 +1,11 @@
+{
+  "sourceRepository": "https://github.com/electionsutah/website",
+  "sourceWorkingTree": "2026-12-07 (includes existing uncommitted design-system improvements)",
+  "sourceFiles": {
+    "src/app.css": "9712c4bd0efa91822936b458cc79978d75df2a5eb28b96b5ab51a2e0246025ac",
+    "src/EvidencePopover.svelte": "41c098052d87adf599f80328f62101e6f6b04e358630b701a14b61d8fb0eafdf",
+    "src/lib/anchored-popover.ts": "4c85bcbb8324994627179d6f4e3ddbf50c0d6a08b580b17776ee8addac86d5ea"
+  },
+  "reference": "https://propublica.design",
+  "note": "Navigation and documentation structure inspired by ProPublica; no ProPublica branding or component source copied. Tokens and popover behavior extracted from Elections Utah."
+}

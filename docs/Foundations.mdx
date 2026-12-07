@@ -1,0 +1,46 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+
+<Meta title="Foundations/Guidance" />
+
+# Foundations
+
+## Canonical tokens
+
+`src/tokens.css` is the authored source. `npm run tokens` generates TypeScript, plain JSON, and the Tailwind theme bridge. Commit generated files together with the source. The check command rejects stale outputs.
+
+The Token explorer displays actual values. Search names or choose a group in Controls to inspect colors, typography, spacing, radii, and elevation.
+
+## Color
+
+Use ink and text for primary content, muted for supporting text, paper for white surfaces, and page or warm-white for section backgrounds. Blue signals actions and links. Party colors identify affiliations only when accompanied by their names.
+
+A token’s existence does not mean every foreground/background combination has sufficient contrast. Check the specific pairing and state. Subtle and rule colors are primarily decorative; do not use them for essential small text without verification.
+
+## Typography
+
+**Source Serif 4** carries editorial headings and explanatory prose. **Noto Sans** supports controls and dense data. Use the monospace stack for code. Self-hosted variable font files include their SIL Open Font License notices.
+
+The type scale spans 11–28 CSS pixels. Small sizes exist for compact metadata, not long reading passages. Display headings remain fluid expressions at the page level.
+
+## Spacing and layout
+
+The spacing scale follows a 4px grid with half steps. Larger spacing ranges from 36–64px. Page and wide gutters use `clamp()` so layouts adapt without duplicating spacing values.
+
+The existing website uses content breakpoints at 700px and 1000px. Treat them as inherited layout guidance, not a requirement to hide content at those widths. Keep essential tasks available when columns stack.
+
+## Motion and elevation
+
+Use shadows for overlays and modest separation. Preserve visible borders where depth alone is insufficient. Respect reduced-motion preferences; components in this package do not require animation to convey state.
+
+## Source mapping
+
+| Shared asset | Original website source |
+| --- | --- |
+| Tokens and font declarations | `src/app.css` |
+| Button variants | `.btn` styles in `src/app.css` |
+| Evidence popover anatomy | `src/EvidencePopover.svelte` |
+| Anchored positioning | `src/lib/anchored-popover.ts` |
+| Affiliation and result primitives | Existing affiliation palette and result displays |
+
+The repository’s `provenance.json` records source hashes. Future changes belong in this library, with a versioned consumer update.
+

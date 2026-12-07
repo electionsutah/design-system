@@ -1,0 +1,10 @@
+import type { Meta, StoryObj } from '@storybook/svelte-vite';
+import Demo from './ButtonDemo.svelte';
+const meta = { title: "Components/Button", component: Demo, tags: ['autodocs'], ...{"args": {"variant": "primary", "disabled": false, "large": false, "label": "Apply filters"}, "argTypes": {"variant": {"control": "select", "options": ["primary", "secondary", "text"]}}} } satisfies Meta<typeof Demo>;
+export default meta;
+type Story = StoryObj<typeof meta>;
+export const Primary = {};
+export const Secondary = { args: { variant: 'secondary' } };
+export const Text = { args: { variant: 'text' } };
+export const Disabled = { args: { disabled: true } };
+export const Large = { args: { large: true } };

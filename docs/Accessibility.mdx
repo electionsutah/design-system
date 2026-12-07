@@ -1,0 +1,28 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+
+<Meta title="Accessibility/Checklist" />
+
+# Accessibility
+
+This library targets WCAG 2.2 Level AA as its product-quality baseline. [W3C’s WCAG overview](https://www.w3.org/WAI/standards-guidelines/wcag/) explains the standards and supporting guidance. Automated checks are one part of validation; they do not establish complete conformance.
+
+## Before releasing a component
+
+- Use semantic HTML and descriptive accessible names.
+- Test Tab, Shift+Tab, Enter, and Space. Overlays must support dismissal and focus return.
+- Keep a visible focus indicator and logical reading order.
+- Check default, hover, focus, disabled, and error states where relevant.
+- Check foreground/background contrast for each actual pairing.
+- Pair color with text in affiliations, statuses, and results.
+- Test at 320, 768, and 1440 CSS pixels and at browser zoom; ensure long labels wrap.
+- Respect reduced-motion preferences and avoid motion-dependent instructions.
+- Keep source links and supporting explanations available to keyboard and assistive technology users.
+
+## Tooling
+
+The Accessibility panel is included in Storybook for inspecting each live example. `npm run check` covers token synchronization, Svelte/TypeScript diagnostics, and token/positioning contracts. `npm run build` verifies distributable and documentation builds. Release verification must additionally exercise browser behavior; passing a build is not a keyboard or screen-reader audit.
+
+## Reporting a problem
+
+Open an issue in the repository with the component, story URL, browser and assistive technology, expected behavior, and actual behavior. Include the task affected and a minimal reproduction.
+
