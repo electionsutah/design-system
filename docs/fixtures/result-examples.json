@@ -1,0 +1,132 @@
+{
+  "capturedOn": "2026-12-07",
+  "sourceFile": "public/data/results/2024-general.json",
+  "sourceSha256": "80f417052a2cf2584d5e21f6625136484c26a890eb78fe0e8991ff2d50539b04",
+  "contests": [
+    {
+      "id": "General11052024-Utah-88e40000-968a-0c37-7d29-08dce9374086",
+      "name": "U.S. Senate",
+      "category": "Federal",
+      "total": 1463509,
+      "options": [
+        {
+          "id": "88e40000-968a-0c37-8a13-08dce9374086",
+          "name": "John Curtis",
+          "party": "Republican",
+          "votes": 914700,
+          "winner": false,
+          "isCandidate": true,
+          "sourceName": "JOHN CURTIS"
+        },
+        {
+          "id": "88e40000-968a-0c37-85db-08dce9374086",
+          "name": "Caroline Gleich",
+          "party": "Democratic",
+          "votes": 464515,
+          "winner": false,
+          "isCandidate": true,
+          "sourceName": "CAROLINE GLEICH"
+        },
+        {
+          "id": "88e40000-968a-0c37-8e12-08dce9374086",
+          "name": "Carlton E. Bowen",
+          "party": "Independent American",
+          "votes": 83972,
+          "winner": false,
+          "isCandidate": true,
+          "sourceName": "CARLTON E. BOWEN"
+        },
+        {
+          "id": "88e40000-968a-0c37-7f09-08dce9374086",
+          "name": "Laird Fetzer Hamblin",
+          "party": "Unaffiliated",
+          "votes": 322,
+          "winner": false,
+          "isCandidate": true,
+          "sourceName": "LAIRD FETZER HAMBLIN"
+        }
+      ],
+      "source": "https://electionresults.utah.gov/results/public/Utah/elections/General11052024/ballot-items/88e40000-968a-0c37-7d29-08dce9374086",
+      "year": 2024,
+      "electionDate": "2024-11-05",
+      "asOf": "2025-11-04T18:26:56.0183194Z",
+      "totalBasis": "published contest total"
+    },
+    {
+      "id": "General11052024-Utah-88e40000-968a-0c37-fd62-08dce9374086",
+      "name": "Governor & Lieutenant Governor",
+      "category": "Local & measures",
+      "total": 1477457,
+      "options": [
+        {
+          "id": "88e40000-968a-0c37-0ba0-08dce9374087",
+          "name": "Spencer J. Cox Deidre M. Henderson",
+          "party": "Republican",
+          "votes": 781431,
+          "winner": false,
+          "isCandidate": true,
+          "sourceName": "SPENCER J. COX DEIDRE M. HENDERSON"
+        },
+        {
+          "id": "88e40000-968a-0c37-02fe-08dce9374087",
+          "name": "Brian Smith King Rebekah Cummings",
+          "party": "Democratic",
+          "votes": 420514,
+          "winner": false,
+          "isCandidate": true,
+          "sourceName": "BRIAN SMITH KING REBEKAH CUMMINGS"
+        },
+        {
+          "id": "88e40000-968a-0c37-103a-08dce9374087",
+          "name": "Phil Lyman Natalie Clawson",
+          "party": "Unaffiliated",
+          "votes": 200551,
+          "winner": false,
+          "isCandidate": true,
+          "sourceName": "PHIL LYMAN NATALIE CLAWSON"
+        },
+        {
+          "id": "88e40000-968a-0c37-fe5b-08dce9374086",
+          "name": "J. Robert Latham Barry Evan Short",
+          "party": "Libertarian",
+          "votes": 41164,
+          "winner": false,
+          "isCandidate": true,
+          "sourceName": "J. ROBERT LATHAM BARRY EVAN SHORT"
+        },
+        {
+          "id": "88e40000-968a-0c37-1d0c-08dce9374087",
+          "name": "Tommy Williams Archie A. Williams III",
+          "party": "Independent American",
+          "votes": 27480,
+          "winner": false,
+          "isCandidate": true,
+          "sourceName": "TOMMY WILLIAMS ARCHIE A. WILLIAMS III"
+        },
+        {
+          "id": "88e40000-968a-0c37-18d0-08dce9374087",
+          "name": "Tom Tomeny William Lansing Taylor",
+          "party": "Unaffiliated",
+          "votes": 5792,
+          "winner": false,
+          "isCandidate": true,
+          "sourceName": "TOM TOMENY WILLIAM LANSING TAYLOR"
+        },
+        {
+          "id": "88e40000-968a-0c37-147d-08dce9374087",
+          "name": "Charlie Tautuaa Sylvia Miera Fisk",
+          "party": "Unaffiliated",
+          "votes": 525,
+          "winner": false,
+          "isCandidate": true,
+          "sourceName": "CHARLIE TAUTUAA SYLVIA MIERA FISK"
+        }
+      ],
+      "source": "https://electionresults.utah.gov/results/public/Utah/elections/General11052024/ballot-items/88e40000-968a-0c37-fd62-08dce9374086",
+      "year": 2024,
+      "electionDate": "2024-11-05",
+      "asOf": "2025-11-04T18:26:56.0183194Z",
+      "totalBasis": "published contest total"
+    }
+  ]
+}

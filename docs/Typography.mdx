@@ -1,0 +1,26 @@
+import { Meta, Canvas } from '@storybook/addon-docs/blocks';
+import * as TokenStories from './Tokens.stories';
+
+<Meta title="Foundations/Typography" />
+
+# Typography
+
+Source Serif 4 gives the archive an editorial voice. Noto Sans keeps navigation, controls, and dense records clear. Both typefaces are self-hosted variable fonts with license notices included in the package.
+
+<div className="docs-type-sample"><p className="docs-kicker">Source Serif 4 · Editorial</p><p className="docs-serif-example">Every election is part of Utah’s story.</p><p className="docs-kicker">Noto Sans · Interface</p><p className="docs-sans-example">Explore people, places, and elections.</p></div>
+
+## Typefaces
+<Canvas of={TokenStories.Typography} />
+
+## Type scale
+Use readable body sizes for prose. The smallest sizes serve compact metadata; they should not carry long explanations. Display sizes use local fluid expressions rather than changing canonical tokens.
+
+<Canvas of={TokenStories.TypeScale} />
+
+## Reading and hierarchy
+Use one h1 and ordered heading levels. Keep prose near 65–75 characters per line and allow generous line height. Let long names wrap; avoid fixed-height text containers. Use tabular numerals when aligning numeric data.
+
+```css
+.introduction { font-family: var(--font-serif); line-height: 1.65; max-width: 70ch; }
+.controls { font-family: var(--font-sans); }
+```

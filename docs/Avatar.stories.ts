@@ -1,0 +1,10 @@
+import type { Meta, StoryObj } from '@storybook/svelte-vite';
+import Demo from './AvatarDemo.svelte';
+const meta = { title: 'Components/Avatar', component: Demo, tags: ['autodocs'], parameters: { docs: { description: { component: 'John Curtis’s existing main-site portrait, a neutral fallback, compact and portrait sizes, and meaningful versus decorative alternatives. The consuming application resolves the image and any affiliation treatment. This demo intentionally uses a neutral fallback.' } } }, args: { withPhoto: true, size: 72, standalone: false }, argTypes: { size: { control: { type: 'range', min: 32, max: 144, step: 8 } } } } satisfies Meta<typeof Demo>;
+export default meta;
+type Story = StoryObj<typeof meta>;
+export const Default: Story = {};
+export const Fallback: Story = { args: { withPhoto: false } };
+export const Compact: Story = { args: { size: 44 } };
+export const Portrait: Story = { args: { size: 144 } };
+export const Standalone: Story = { args: { standalone: true } };

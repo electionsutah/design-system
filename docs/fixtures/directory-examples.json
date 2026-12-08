@@ -1,0 +1,229 @@
+{
+  "capturedOn": "2026-12-07",
+  "source": "https://www.electionsutah.org/data/filings.json",
+  "sourceFile": "dist/data/filings.json",
+  "sourceSha256": "995de9c0a048e653acc66ab4596757c28f9bbb004edd48a801ece63d724f0d9e",
+  "note": "Documentation snapshot of website-exported filing records. Counts summarize this snapshot, not votes or certified results. People are grouped by the exported personId; place IDs and record URLs are supplied by the website.",
+  "people": [
+    {
+      "name": "Spencer J. Cox",
+      "office": "Governor & Lieutenant Governor",
+      "party": "Utah Republican Party",
+      "year": 2024,
+      "filings": 4,
+      "href": "https://www.electionsutah.org/people/spencer-j-cox/",
+      "source": "https://vote.utah.gov/2024-candidate-filings/"
+    },
+    {
+      "name": "Deidre Henderson",
+      "office": "State Senate District 7",
+      "party": "Utah Republican Party",
+      "year": 2016,
+      "filings": 2,
+      "href": "https://www.electionsutah.org/people/deidre-henderson/",
+      "source": "https://vote.utah.gov/wp-content/uploads/2023/09/2016-General-Election-Statewide-Canvass.xlsx"
+    },
+    {
+      "name": "Derek L Kitchen",
+      "office": "U.S. House District 1",
+      "party": "Utah Democratic Party",
+      "year": 2026,
+      "filings": 6,
+      "href": "https://www.electionsutah.org/people/derek-kitchen/",
+      "source": "https://vote.utah.gov/wp-content/uploads/2026/03/Kitchen-Statement.pdf"
+    },
+    {
+      "name": "John Curtis",
+      "office": "U.S. Senate",
+      "party": "Utah Republican Party",
+      "year": 2024,
+      "filings": 9,
+      "href": "https://www.electionsutah.org/people/john-curtis/",
+      "source": "https://vote.utah.gov/wp-content/uploads/2024/01/Curtis-John-USSen.pdf"
+    },
+    {
+      "name": "Mike Lee",
+      "office": "U.S. Senate",
+      "party": "Utah Republican Party",
+      "year": 2022,
+      "filings": 6,
+      "href": "https://www.electionsutah.org/people/mike-lee/",
+      "source": "https://web.archive.org/web/20220309131333/https://voteinfo.utah.gov/wp-content/uploads/sites/42/2022/03/Lee-Senate-Website.pdf"
+    },
+    {
+      "name": "Brian S. King",
+      "office": "State House District 23",
+      "party": "Utah Democratic Party",
+      "year": 2022,
+      "filings": 9,
+      "href": "https://www.electionsutah.org/people/brian-s-king/",
+      "source": "https://web.archive.org/web/20220628010257/https://voteinfo.utah.gov/wp-content/uploads/sites/42/2022/03/King-House-23-Website.pdf"
+    }
+  ],
+  "parties": [
+    {
+      "name": "Nonpartisan",
+      "people": 8267,
+      "filings": 11053,
+      "year": 2026,
+      "href": "https://www.electionsutah.org/parties/nonpartisan/",
+      "source": "https://electionresults.utah.gov/results/public/beaver-county-ut/elections/General11032026/ballot-items/01000000-79d4-daef-fad2-08df296bec8a"
+    },
+    {
+      "name": "Utah Republican Party",
+      "people": 1924,
+      "filings": 3573,
+      "year": 2026,
+      "href": "https://www.electionsutah.org/parties/utah-republican-party/",
+      "source": "https://electionresults.utah.gov/results/public/beaver-county-ut/elections/General11032026/ballot-items/01000000-79d4-daef-f7b4-08df296bec8a"
+    },
+    {
+      "name": "Utah Democratic Party",
+      "people": 1410,
+      "filings": 2047,
+      "year": 2026,
+      "href": "https://www.electionsutah.org/parties/utah-democratic-party/",
+      "source": "https://electionresults.utah.gov/results/public/cache-county-ut/elections/General11032026/ballot-items/01000000-0302-e632-e9f8-08df2959314a"
+    },
+    {
+      "name": "Not reported",
+      "people": 823,
+      "filings": 994,
+      "year": 2026,
+      "href": "https://www.electionsutah.org/parties/not-reported/",
+      "source": "https://electionresults.utah.gov/results/public/carbon-county-ut/elections/General11032026/ballot-items/01000000-ad2f-2ac1-d92d-08df2ec3ac36"
+    },
+    {
+      "name": "Unaffiliated",
+      "people": 266,
+      "filings": 274,
+      "year": 2026,
+      "href": "https://www.electionsutah.org/parties/unaffiliated/",
+      "source": "https://electionresults.utah.gov/results/public/box-elder-county-ut/elections/General11032026/ballot-items/01000000-937d-0c5f-b0b7-08df2b00ddd0"
+    },
+    {
+      "name": "Utah Libertarian Party",
+      "people": 142,
+      "filings": 214,
+      "year": 2026,
+      "href": "https://www.electionsutah.org/parties/utah-libertarian-party/",
+      "source": "https://electionresults.utah.gov/results/public/salt-lake-county-ut/elections/General11032026/ballot-items/01000000-68b8-edcd-8002-08df2650840f"
+    }
+  ],
+  "places": [
+    {
+      "name": "Salt Lake County",
+      "people": 1663,
+      "filings": 2628,
+      "year": 2026,
+      "href": "https://www.electionsutah.org/places/salt-lake/",
+      "source": "https://electionresults.utah.gov/results/public/salt-lake-county-ut/elections/General11032026/ballot-items/01000000-68b8-edcd-8221-08df2650840f"
+    },
+    {
+      "name": "Utah County",
+      "people": 949,
+      "filings": 1205,
+      "year": 2026,
+      "href": "https://www.electionsutah.org/places/utah/",
+      "source": "https://electionresults.utah.gov/results/public/utah-county-ut/elections/General11032026/ballot-items/01000000-e219-cce4-de0d-08df2a14a656"
+    },
+    {
+      "name": "Weber County",
+      "people": 582,
+      "filings": 732,
+      "year": 2026,
+      "href": "https://www.electionsutah.org/places/weber/",
+      "source": "https://electionresults.utah.gov/results/public/weber-county-ut/elections/General11032026/ballot-items/01000000-c38c-37de-ae83-08df2960cb59"
+    },
+    {
+      "name": "Davis County",
+      "people": 593,
+      "filings": 729,
+      "year": 2026,
+      "href": "https://www.electionsutah.org/places/davis/",
+      "source": "https://electionresults.utah.gov/results/public/davis-county-ut/elections/General11032026/ballot-items/01000000-6996-338b-9718-08df257507b7"
+    },
+    {
+      "name": "Cache County",
+      "people": 572,
+      "filings": 710,
+      "year": 2026,
+      "href": "https://www.electionsutah.org/places/cache/",
+      "source": "https://electionresults.utah.gov/results/public/cache-county-ut/elections/Primary06232026/ballot-items/01000000-7283-3371-3560-08decd64da4e"
+    },
+    {
+      "name": "Washington County",
+      "people": 458,
+      "filings": 590,
+      "year": 2026,
+      "href": "https://www.electionsutah.org/places/washington/",
+      "source": "https://electionresults.utah.gov/results/public/washington-county-ut/elections/General11032026/ballot-items/01000000-f494-fcbe-89dc-08df2ad77513"
+    }
+  ],
+  "elections": [
+    {
+      "name": "2026",
+      "year": 2026,
+      "people": 865,
+      "filings": 1006,
+      "href": "https://www.electionsutah.org/elections/2026/",
+      "source": "https://electionresults.utah.gov/results/public/beaver-county-ut/elections/General11032026/ballot-items/01000000-79d4-daef-f7b4-08df296bec8a"
+    },
+    {
+      "name": "2025",
+      "year": 2025,
+      "people": 1592,
+      "filings": 2047,
+      "href": "https://www.electionsutah.org/elections/2025/",
+      "source": "https://electionresults.utah.gov/results/public/beaver-county-ut/elections/Primary08122025/ballot-items/01000000-b231-4e25-93fc-08ddc92d75e7"
+    },
+    {
+      "name": "2024",
+      "year": 2024,
+      "people": 840,
+      "filings": 937,
+      "href": "https://www.electionsutah.org/elections/2024/",
+      "source": "https://vote.utah.gov/wp-content/uploads/2024/01/Alama-Uluave-UTH25.pdf"
+    },
+    {
+      "name": "2023",
+      "year": 2023,
+      "people": 1146,
+      "filings": 1497,
+      "href": "https://www.electionsutah.org/elections/2023/",
+      "source": "https://vote.utah.gov/wp-content/uploads/2023/06/Williams-CD2.pdf"
+    },
+    {
+      "name": "2022",
+      "year": 2022,
+      "people": 225,
+      "filings": 239,
+      "href": "https://www.electionsutah.org/elections/2022/",
+      "source": "https://web.archive.org/web/20220628204338/https://voteinfo.utah.gov/wp-content/uploads/sites/42/2022/03/Heineman-CD3-Website-1.pdf"
+    },
+    {
+      "name": "2021",
+      "year": 2021,
+      "people": 17,
+      "filings": 17,
+      "href": "https://www.electionsutah.org/elections/2021/",
+      "source": "https://outpost.washco.utah.gov/apps/clerk/elections/2021/11/washco-election-20211102-results-summary.pdf"
+    },
+    {
+      "name": "2020",
+      "year": 2020,
+      "people": 332,
+      "filings": 360,
+      "href": "https://www.electionsutah.org/elections/2020/",
+      "source": "https://vote.utah.gov/wp-content/uploads/2020/03/2020-DoC-Aaron-Starks.pdf"
+    },
+    {
+      "name": "2019",
+      "year": 2019,
+      "people": 29,
+      "filings": 29,
+      "href": "https://www.electionsutah.org/elections/2019/",
+      "source": "https://web.archive.org/web/20191016203911/http://www.saratogaspringscity.com/171/Elections"
+    }
+  ]
+}

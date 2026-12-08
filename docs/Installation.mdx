@@ -6,12 +6,12 @@ import { Meta } from '@storybook/addon-docs/blocks';
 
 The package targets Svelte 5. Development requires Node 22.12 or newer.
 
-## Install the release archive
+## Install a built archive
 
-Versioned GitHub release archives include built JavaScript, declarations, Svelte source, fonts, and styles. An npm-registry publication is not required.
+Build and pack this repository to produce an archive with JavaScript, declarations, Svelte source, fonts, and styles. Copy it into the consuming project’s `vendor/` directory. The main site uses this approach so clean builds need neither a sibling checkout nor a registry publication.
 
 ```sh
-npm install https://github.com/electionsutah/design-system/releases/download/v0.1.0/electionsutah-design-system-0.1.0.tgz
+npm install ./vendor/electionsutah-design-system-0.2.0.tgz
 ```
 
 ## Import styles once

@@ -7,3 +7,6 @@ export const AllTokens = {};
 export const Colors = { args: { group: 'color' } };
 export const Spacing = { args: { group: 'space' } };
 export const Typography = { args: { group: 'font' } };
+
+export const TypeScale = { args: { group: 'text' } };
+export const Layout = { args: { group: 'layout' } };

@@ -1,0 +1,34 @@
+import { Meta, Canvas } from '@storybook/addon-docs/blocks';
+import * as TokenStories from './Tokens.stories';
+
+<Meta title="Foundations/Colors" />
+
+# Colors
+
+Neutral surfaces keep the archive readable. Blue identifies actions and links; affiliation colors supplement a visible name.
+
+## Choose by purpose
+| Purpose | Tokens | Guidance |
+| --- | --- | --- |
+| Primary reading | `--color-ink`, `--color-text` | Headings and body text on light surfaces |
+| Supporting text | `--color-muted` | Context and metadata; verify each pairing |
+| Surfaces | `--color-paper`, `--color-page`, `--color-warm-white` | Reading areas and section backgrounds |
+| Actions | `--color-blue`, `--color-blue-dark` | Links and interactive emphasis |
+| Separation | `--color-rule`, `--color-rule-strong` | Decorative dividers and borders |
+| Affiliation | Named party colors | Always include the affiliation in text |
+
+Do not use party colors to infer affiliation or red and blue to imply result status. Check text and non-text contrast for the actual background and interaction state.
+
+## Palette
+Every swatch below shows the authored value and its original token name. Translucent colors appear over a checkerboard.
+
+<Canvas of={TokenStories.Colors} />
+
+## Use in CSS
+```css
+.record-summary {
+  color: var(--color-text);
+  background: var(--color-paper);
+  border-block-start: 1px solid var(--color-rule-strong);
+}
+```

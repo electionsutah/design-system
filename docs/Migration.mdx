@@ -1,0 +1,32 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+
+<Meta title="Migration/Adopting the package" />
+
+# Adopt the shared package
+
+The main website now uses the 0.2.0 package through a vendored archive. See <a target="_top" href="?path=/docs/getting-started-shared-ui--docs">Shared UI</a> for the component map and ownership boundary.
+
+Move the website to the library in reviewable steps. Keep election data, route resolution, and certification logic in the consuming application.
+
+## 1. Import the foundations
+Follow <a target="_top" href="?path=/docs/getting-started-installation--docs">Installation</a>. Replace duplicated token and font declarations with shared imports. Use the generated theme bridge for Tailwind projects.
+
+## 2. Replace literal palette values
+Use CSS variables for styles and the generated TypeScript exports for maps or other JavaScript consumers. Preserve original names and source provenance. CSS expressions such as `var()` and `clamp()` are not resolved pixel values.
+
+## 3. Adopt one component at a time
+Start with Button, then replace evidence overlays using EvidencePopover and its anchored action. Compare focus, dismissal, long labels, and narrow layouts with the existing interface before moving to the next route family.
+
+Card, Affiliation, and ResultRow are presentation primitives. They do not replace complete data-bound website views.
+
+## 4. Verify and release
+Run the consuming application’s checks and build. Review the affected routes in a browser, including source access and historical records. Pin the package version and document any intentional visual changes.
+
+## Ownership
+| Shared library | Elections Utah website |
+| --- | --- |
+| Tokens, fonts, reusable presentation | Election datasets and record validation |
+| Anchored popover behavior | Entity identity and route helpers |
+| Live examples and usage guidance | Provenance contracts and certification logic |
+
+<a target="_top" href="?path=/docs/contributing-workflow--docs">Contributing workflow</a>

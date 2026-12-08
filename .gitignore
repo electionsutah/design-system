@@ -6,3 +6,6 @@ storybook-static/
 *.tgz
 .firecrawl/
 .svelte-kit/
+
+# Local Storybook diagnostics
+debug-storybook.log

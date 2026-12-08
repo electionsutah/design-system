@@ -3,5 +3,6 @@
  export let title = 'Explore Utah elections';
  export let eyebrow = 'Election archive';
  export let href = 'https://www.electionsutah.org/elections/';
+  export let description = 'Find candidates, contests, and source records across election years.';
 </script>
-<Card {title} {eyebrow} {href}><p>Find candidates, contests, and source records across election years.</p></Card>
+<div class="docs-search-example"><Card {title} {eyebrow} {href}><p>{description}</p></Card></div>

@@ -1,0 +1,27 @@
+import { Meta, Canvas } from '@storybook/addon-docs/blocks';
+import * as TokenStories from './Tokens.stories';
+
+<Meta title="Foundations/Spacing" />
+
+# Spacing
+
+Use proximity to show what belongs together. The canonical scale follows a 4px grid with half steps, then larger section intervals.
+
+## A practical rhythm
+- Use smaller steps between a label and its value.
+- Use 16–24px between related controls or compact content blocks.
+- Use 36–64px to separate sections with different purposes.
+- Let the shared page gutters adapt to the available width.
+
+These are starting points, not fixed layout contracts. Increase room when long content or touch interaction needs it.
+
+## Spacing scale
+<Canvas of={TokenStories.Spacing} />
+
+## Compose with tokens
+```css
+.filter-group { display: flex; flex-wrap: wrap; gap: var(--space-3); }
+.record-section { padding-block: var(--space-12); }
+```
+
+<a target="_top" href="?path=/docs/foundations-layout--docs">Continue to layout</a>

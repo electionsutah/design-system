@@ -1,0 +1,8 @@
+import type { Meta, StoryObj } from '@storybook/svelte-vite';
+import Demo from './ComboboxDemo.svelte';
+const meta = { title: 'Components/Combobox', component: Demo, tags: ['autodocs'], parameters: { docs: { description: { component: 'Searchable county choices from the main-site documentation snapshot, with visible selection state. Try “Lake” or “County”, Arrow keys, Enter, Escape, and Clear. Option values are supplied record URLs; choosing one updates the demo selection rather than navigating.' } } }, args: { id: 'county-example', label: 'Choose a county', options: [{"value": "https://www.electionsutah.org/places/salt-lake/", "label": "Salt Lake County", "description": "2,628 filing records in snapshot"}, {"value": "https://www.electionsutah.org/places/utah/", "label": "Utah County", "description": "1,205 filing records in snapshot"}, {"value": "https://www.electionsutah.org/places/weber/", "label": "Weber County", "description": "732 filing records in snapshot"}, {"value": "https://www.electionsutah.org/places/davis/", "label": "Davis County", "description": "729 filing records in snapshot"}, {"value": "https://www.electionsutah.org/places/cache/", "label": "Cache County", "description": "710 filing records in snapshot"}, {"value": "https://www.electionsutah.org/places/washington/", "label": "Washington County", "description": "590 filing records in snapshot"}] } } satisfies Meta<typeof Demo>;
+export default meta;
+type Story = StoryObj<typeof meta>;
+export const Default: Story = {};
+export const SelectedCounty: Story = { args: { id: 'selected-county-example', value: "https://www.electionsutah.org/places/salt-lake/" } };
+export const NoOptions: Story = { args: { id: 'empty-county-example', options: [] } };

@@ -2,33 +2,48 @@ import { Meta } from '@storybook/addon-docs/blocks';
 
 <Meta title="Getting started/Welcome" />
 
-# Elections Utah design system
+<div className="docs-hero">
+  <p className="docs-kicker">Elections Utah · Design system</p>
+  <h1>A shared language.<br />A clearer public record.</h1>
+  <p className="docs-lede">Foundations, components, and guidance for building clear, connected, and traceable election information.</p>
+  <div className="docs-hero-links"><a target="_top" href="?path=/docs/getting-started-design--docs">Start designing →</a><a target="_top" href="?path=/docs/getting-started-installation--docs">Start building →</a></div>
+  <div className="docs-type-banner" aria-hidden="true"><span>Utah votes.</span><span>People. Places. Elections.</span></div>
+</div>
 
-A shared visual language for clear, traceable election information.
+## Getting started
 
-This library brings Elections Utah’s typography, palette, layout foundations, and common Svelte components into one place. Use the navigation to inspect tokens, try component states, and find implementation guidance.
+Find your starting point, then move from guidance to working examples.
 
-## Start here
+<div className="docs-link-grid">
+<a target="_top" href="?path=/docs/getting-started-design--docs"><span className="docs-kicker">For designers</span><strong>Design with the system</strong><span>Choose type, color, and spacing with purpose.</span></a>
+<a target="_top" href="?path=/docs/getting-started-installation--docs"><span className="docs-kicker">For developers</span><strong>Build with shared components</strong><span>Install the package and explore live examples.</span></a>
+<a target="_top" href="?path=/docs/getting-started-editorial--docs"><span className="docs-kicker">For editors</span><strong>Make the record clear</strong><span>Write labels, explain uncertainty, and connect sources.</span></a>
+</div>
 
-- **Design:** open Foundations → Token explorer for actual colors, type specimens, and spacing measurements.
-- **Development:** read Installation, then open a component’s Docs and Canvas tabs. Controls change live examples.
-- **Editorial:** read Election information for affiliation labels, vote totals, and source evidence.
+## Explore the system
 
-## Principles
+<p><a target="_top" href="?path=/docs/getting-started-shared-ui--docs">See the shared UI component map and adoption guide →</a></p>
 
-**Make evidence available.** Keep sources beside the claims they support. Use the anchored evidence popover for sources and methodology.
+<div className="docs-directory">
+<div><h3>Foundations</h3><p>The visual building blocks of Elections Utah.</p><a target="_top" href="?path=/docs/foundations-logo--docs">Logo</a><a target="_top" href="?path=/docs/foundations-colors--docs">Colors</a><a target="_top" href="?path=/docs/foundations-typography--docs">Typography</a><a target="_top" href="?path=/docs/foundations-spacing--docs">Spacing</a><a target="_top" href="?path=/docs/foundations-layout--docs">Layout</a><a target="_top" href="?path=/docs/foundations-token-explorer--docs">All tokens</a></div>
+<div><h3>Components</h3><p>Reusable Svelte primitives with live controls.</p><a target="_top" href="?path=/docs/components-siteheader--docs">Site header</a><a target="_top" href="?path=/docs/components-indexcard--docs">Index cards</a><a target="_top" href="?path=/docs/components-resultcardframe--docs">Result layouts</a><a target="_top" href="?path=/docs/components-button--docs">Button</a><a target="_top" href="?path=/docs/components-card--docs">Card</a><a target="_top" href="?path=/docs/components-evidence-popover--docs">Evidence popover</a><a target="_top" href="?path=/docs/components-affiliation--docs">Affiliation</a><a target="_top" href="?path=/docs/components-result-row--docs">Result row</a></div>
+<div><h3>Practice</h3><p>Put the pieces together with care.</p><a target="_top" href="?path=/docs/patterns-evidence-and-election-semantics--docs">Election information</a><a target="_top" href="?path=/docs/utilities-anchored-popovers--docs">Anchored popovers</a><a target="_top" href="?path=/docs/accessibility-checklist--docs">Accessibility checklist</a><a target="_top" href="?path=/docs/contributing-workflow--docs">Contributing</a><a target="_top" href="?path=/docs/migration-adopting-the-package--docs">Adopting the package</a></div>
+</div>
 
-**Keep information legible.** Use Source Serif 4 for editorial hierarchy and Noto Sans for controls and compact data.
+## Our principles
 
-**Describe uncertainty.** Distinguish unavailable, incomplete, unofficial, and certified data with explicit text.
+### Evidence stays close
+Keep primary sources and methodology beside the claims they support.
 
-**Keep the archive connected.** Link people, offices, places, parties, and election records to their existing Elections Utah pages.
+### Clarity comes first
+Use legible typography, descriptive labels, and consistent hierarchy. Pair color with words.
 
-## Scope and maturity
+### Uncertainty is information
+Distinguish missing, partial, unofficial, and certified data explicitly.
 
-Version 0.1.0 establishes the shared package and living documentation. Tokens and popover behavior were extracted from the existing website. Button styles preserve its existing variants; Card, Affiliation, and ResultRow are reusable primitives derived from existing visual patterns. They do not replace the website’s full data-bound views automatically.
+### The archive stays connected
+Connect people, offices, places, parties, and elections through the website’s established entity routes.
 
-The documentation structure takes inspiration from [ProPublica Design](https://propublica.design/). All branding and component values here come from Elections Utah.
+<div className="docs-note"><strong>Version 0.2.0 · Shared website UI</strong><p>This package includes the website’s visual foundations, navigation, index cards, result layouts, avatars, and controls. Election records, identity resolution, and certification logic belong in the website. Examples are illustrative unless otherwise stated.</p></div>
 
-[Website](https://www.electionsutah.org/) · [Source repository](https://github.com/electionsutah/design-system)
-
+[Visit Elections Utah](https://www.electionsutah.org/) · [Source repository](https://github.com/electionsutah/design-system)

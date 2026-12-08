@@ -1,0 +1,38 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+
+<Meta title="Utilities/Anchored popovers" />
+
+# Anchored popovers
+
+Use `EvidencePopover` for sources and explanatory notes. Its `anchoredPopover` action keeps the overlay near the invoking control as the page scrolls, resizes, or its content changes.
+
+## Prefer the shared component
+```svelte
+<script>
+  import { Button, EvidencePopover } from '@electionsutah/design-system';
+</script>
+<Button popovertarget="office-source">Sources and notes</Button>
+<EvidencePopover id="office-source" title="Office record source">
+  <p>Publisher, document, relevant dates, and a link to the original record.</p>
+</EvidencePopover>
+```
+
+Use a unique, stable ID for each instance. The trigger and popover must refer to the same ID. Keep the trigger near the claim it explains.
+
+## Direct action usage
+For a custom overlay that already has the correct native popover semantics:
+```svelte
+<script>
+  import { anchoredPopover } from '@electionsutah/design-system';
+</script>
+<button popovertarget="method-note">Methodology</button>
+<div id="method-note" popover="auto" use:anchoredPopover={'method-note'}>
+  <p>Explain the method here.</p>
+  <button popovertarget="method-note" popovertargetaction="hide">Close</button>
+</div>
+```
+
+## Verify interaction
+Open the overlay from the keyboard. Check Escape, outside-click dismissal, close controls, focus return, scrolling, and placement near viewport edges. Native Popover API support is required; check the consuming application’s browser requirements.
+
+<a target="_top" href="?path=/docs/components-evidence-popover--docs">Try the evidence example</a>

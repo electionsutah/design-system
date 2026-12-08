@@ -1,0 +1,32 @@
+import { Meta, Canvas } from '@storybook/addon-docs/blocks';
+import * as TokenStories from './Tokens.stories';
+
+<Meta title="Foundations/Layout" />
+
+# Layout
+
+Build around the reading order. Let columns appear when the content has enough room, and stack them when it does not.
+
+## Fluid grid
+<div className="docs-layout-demo" aria-label="Example grid with three equal columns"><span>People</span><span>Places</span><span>Elections</span></div>
+
+```css
+.record-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: var(--space-6);
+}
+```
+
+## Gutters and breakpoints
+The website’s inherited content breakpoints are 700px and 1000px. Use them as context, then choose a breakpoint when the content needs it. Preserve essential tasks, labels, and source access when a layout stacks.
+
+The canonical page gutters use `clamp()`. These are CSS expressions whose rendered width depends on the viewport.
+
+<Canvas of={TokenStories.Layout} />
+
+## Long content and dense data
+Allow names and headings to wrap. Give grid and flex children `min-width: 0`. Keep code blocks and genuinely wide tables scrollable within their own container. Test at 320, 768, and 1440 CSS pixels and with enlarged text.
+
+## Layering
+Keep ordinary content in document flow. Use the shared <a target="_top" href="?path=/docs/utilities-anchored-popovers--docs">anchored popover action</a> for evidence overlays instead of absolute page coordinates.

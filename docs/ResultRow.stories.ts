@@ -1,0 +1,10 @@
+import type { Meta, StoryObj } from '@storybook/svelte-vite';
+import Demo from './ResultRowDemo.svelte';
+const meta = { title: 'Components/Result row', component: Demo, tags: ['autodocs'], parameters: { docs: { description: { component: 'An actual archived U.S. Senate candidate row with election context and its original result source. Separate synthetic examples demonstrate zero votes, zero totals, and long labels without altering historical returns. ResultRow is a small bar primitive; ResultCandidate supports richer linked or formatted content.' } } }, args: { scenario: 'archived', optionIndex: 0 }, argTypes: { scenario: { control: 'select', options: ['archived', 'zero-votes', 'zero-total', 'long-name'] } } } satisfies Meta<typeof Demo>;
+export default meta;
+type Story = StoryObj<typeof meta>;
+export const Default: Story = {};
+export const DemocraticCandidate: Story = { args: { optionIndex: 1 } };
+export const ZeroVotes: Story = { args: { scenario: 'zero-votes' } };
+export const ZeroTotal: Story = { args: { scenario: 'zero-total' } };
+export const LongName: Story = { args: { scenario: 'long-name' } };

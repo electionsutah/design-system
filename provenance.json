@@ -7,5 +7,39 @@
     "src/lib/anchored-popover.ts": "4c85bcbb8324994627179d6f4e3ddbf50c0d6a08b580b17776ee8addac86d5ea"
   },
   "reference": "https://propublica.design",
-  "note": "Navigation and documentation structure inspired by ProPublica; no ProPublica branding or component source copied. Tokens and popover behavior extracted from Elections Utah."
+  "note": "Navigation and documentation structure inspired by ProPublica; no ProPublica branding or component source copied. Tokens and popover behavior extracted from Elections Utah.",
+  "visualExtraction": {
+    "date": "2026-12-07",
+    "sourceWorkingTree": "Includes pre-existing uncommitted website changes; extraction preserves current UI.",
+    "files": {
+      "src/App.svelte": "49fae21934123e808ca0602661576bd63728380f9fbe84bb918c08986c60a367",
+      "src/EntityViews.svelte": "bab2666c6edbf3c71b990b090028fadb255218e9de5df0521c49c2682afec523",
+      "src/ResultCard.svelte": "67e5c1aee4433c081d94340874e112a8f8455d2d841e068d857fd336b6643c16",
+      "src/IndexHeader.svelte": "0bf59d4eb3527550707698bb2ced5610c17be1548090de2262993361b5980539",
+      "src/IndexControls.svelte": "8e231f195d10d6b70f5207717fa3f9f06c9e26903401bb4bdb0bad9d001617d5",
+      "src/Combobox.svelte": "9509078c22d19a784c455e7a2ca09c38fa37d98b70a16263850dcbd235302e11",
+      "src/PersonAvatar.svelte": "d79045ec010408be0ad4b9e916432ca52133ec25f2ea13a4e7859bec2b4f39fe",
+      "src/Breadcrumbs.svelte": "c33dcf4821fe3345d8a59053dc7a562961e68931386b4724cc6d9324b85c145a",
+      "src/SearchField.svelte": "2e2ef47915804f607faba8e0fb19c2dfcb93ff59a32014c264b9ae18ba7c605b",
+      "src/SortHeader.svelte": "394156168b6f24b6c74c94e9030ed32b8e6d24c8801725916e423b7ff833939b",
+      "src/Icon.svelte": "39531aa44af3e79a93f9fa9a0fea8ffd17d518f595e10a3b7cc765ac0ce98350",
+      "src/app.css": "9712c4bd0efa91822936b458cc79978d75df2a5eb28b96b5ab51a2e0246025ac",
+      "src/labs.css": "6e789330a21a9cd7c6eef99d1f0b4659520628ddddcb31e9ce731412f0badf21"
+    },
+    "boundary": "Presentation only. Website retains record lookup, routes, entity resolution, result calculations and certification."
+  },
+  "documentationBrandAssets": {
+    "/Users/trobbins/Synaptic Code/elections-utah/public/images/logo-editorial-blue.svg": {
+      "copy": ".storybook/public/brand/logo-editorial-blue.svg",
+      "sha256": "41fb7b8de3c2c1b35ccd4c3b5ff9ae34c80cff5e1bfed1cf8c619181192c619a"
+    },
+    "/Users/trobbins/Synaptic Code/elections-utah/public/images/logo-editorial-nav.svg": {
+      "copy": ".storybook/public/brand/logo-editorial-nav.svg",
+      "sha256": "fcd3fdd48fbdde14e1c372cf7370534d1e13af85fc2b1c17980136e0a8ede265"
+    },
+    "/Users/trobbins/Synaptic Code/elections-utah/public/favicon.svg": {
+      "copy": ".storybook/public/brand/favicon.svg",
+      "sha256": "df352500140d889e54efafc76a839aab8e92ca38dd4f5f01bb0393f1836d5718"
+    }
+  }
 }

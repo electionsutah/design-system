@@ -1,0 +1,64 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+
+<Meta title="Getting started/Shared UI" />
+
+# Reuse the website UI
+
+Version 0.2.0 extracts the website’s visual components into the shared Svelte package. Other ELUT projects can use the same navigation, index cards, headers, result layouts, avatars, and controls without importing the website’s datasets.
+
+## Component map
+
+| Website UI | Shared component | What the project supplies |
+| --- | --- | --- |
+| Main menu and mobile navigation | SiteHeader | Brand, logo, links, current page, optional router |
+| People, places, parties, offices, and election index tiles | IndexCard | Variant, title, URL, metadata, media and utility slots |
+| Directory heading | IndexHeader | Title, intro, optional photo |
+| Person photo or fallback | Avatar | Resolved image and fallback colors |
+| Election-result display | ResultCardFrame + ResultCandidate | Formatted values, linked names, map, status and sources |
+| Search and filter tools | SearchField + IndexControls + Combobox | Query, option lists, counts, selection and callbacks |
+| Tables and hierarchy | SortHeader + Breadcrumbs | Sort state, headings and resolved links |
+| Sources and notes | EvidencePopover + anchoredPopover | Evidence content and unique IDs |
+
+## Import once
+
+```ts
+import '@electionsutah/design-system/tokens.css';
+import '@electionsutah/design-system/fonts.css';
+import '@electionsutah/design-system/components.css';
+import { SiteHeader, IndexCard, Avatar, ResultCardFrame } from '@electionsutah/design-system';
+```
+
+Use `theme.css` after Tailwind instead of `tokens.css` in Tailwind v4 projects. Component styles live in the `components` cascade layer; application styles can add layout without duplicating the visual system. There is no document reset in the package.
+
+## A reusable index card
+
+```svelte
+<script>
+  import { IndexCard, Avatar } from '@electionsutah/design-system';
+</script>
+<IndexCard title="Example person" href="/people/example/" variant="person"
+  description="Example office" count="12 filings">
+  <Avatar slot="media" className="card-avatar" />
+  <small slot="affiliation" class="card-party">Affiliation supplied by the project</small>
+</IndexCard>
+```
+
+The media and affiliation slots are inside the record link. Keep them decorative or textual. Put independent links, buttons, photo credit, and source popovers in the `utilities` slot to avoid nested interactive controls.
+
+## Ownership boundary
+
+The library accepts display-ready content. It does not import election files, infer an affiliation, resolve a person, construct an entity route, declare a winner, or determine certification. A project may retain thin adapters such as the website’s PersonAvatar, which resolves a photo and palette before rendering Avatar.
+
+ResultCardFrame owns layout; its named slots are `heading`, `visual`, `results`, `certification`, and `footer`. Its default slot holds additional detail. ResultCandidate provides `name`, `affiliation`, `share`, and `votes` slots. This preserves application-specific number formatting, animated values, identity links, and certification logic.
+
+## Controlled interactions
+
+SiteHeader accepts an optional `navigate(href)` callback; otherwise anchors use native navigation. Bind `menuOpen` when a route or search overlay also controls the menu. Supply a unique `navId` if multiple headers appear on a page.
+
+IndexControls accepts display facets and controlled query, selection, and view values. It emits requested changes through callbacks; the project must recompute facets and results. Combobox accepts optional `rankOptions` to preserve application-specific ranking. SortHeader emits a column key and exposes the supplied ordering through `aria-sort`.
+
+## Website adoption
+
+The main site installs a versioned package archive stored in its `vendor/` directory. This makes clean builds independent of a sibling checkout or an unpublished registry version. Shared tokens, fonts, styles, primitives, navigation, entity tiles, and result presentation come from the installed package. Website adapters retain data and routing logic.
+
+To update, build and pack this library, copy the archive into the consumer’s `vendor/`, install that exact file, and commit both the archive and lockfile. Run both repositories’ checks and builds, followed by relevant browser checks. Local validation is not a production deployment or an accessibility certification.
